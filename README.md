@@ -1,6 +1,6 @@
 # VMcare
 
-VMcare is an offline-first AI symptom triage web application for rural and low-bandwidth settings. It uses a MERN backend, a public Vite client, and an administrative dashboard.
+VMcare is an AI symptom triage web application for rural and low-bandwidth settings. It uses a MERN backend, a public Vite client, and an administrative dashboard.
 
 Clinical safety note: the starter rules are WHO IMCI-style educational content for fever, cough, diarrhea, vomiting, headache, abdominal pain, rash, and pregnancy danger signs. They must be reviewed, localized, and approved by qualified medical professionals before real-world use.
 
